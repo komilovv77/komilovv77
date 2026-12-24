@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" width="680" height="220" role="img" aria-label="Abdulloh Komilov, full-stack developer">
+<style>
+.ray{animation:glow 6s ease-in-out infinite;opacity:.2}
+.ray:nth-child(even){animation-delay:-3s}
+@keyframes glow{50%{opacity:.65}}
+@media (prefers-reduced-motion:reduce){.ray{animation:none;opacity:.35}}
+text{font-family:Georgia,'Times New Roman',serif;text-anchor:middle}
+</style>
+<rect width="680" height="220" fill="#0f1a2b"/>
+<g stroke="#c9a54c" fill="none">
+<path class="ray" d="M340 206L24 160"/><path class="ray" d="M340 206L24 100"/><path class="ray" d="M340 206L60 38"/><path class="ray" d="M340 206L150 22"/><path class="ray" d="M340 206L250 22"/><path class="ray" d="M340 206V22"/><path class="ray" d="M340 206L430 22"/><path class="ray" d="M340 206L530 22"/><path class="ray" d="M340 206L620 38"/><path class="ray" d="M340 206L656 100"/><path class="ray" d="M340 206L656 160"/>
+<path stroke-width="2" d="M40 14H640V30H664V190H640V206H40V190H16V30H40Z"/>
+<path d="M46 22H634V38H656V182H634V198H46V182H24V38H46Z"/>
+<rect x="130" y="62" width="420" height="96" fill="#0f1a2b"/>
+</g>
+<text x="340" y="108" fill="#f1e3b5" font-size="26" letter-spacing="4">ABDULLOH KOMILOV</text>
+<text x="340" y="138" fill="#c9a54c" font-size="13" letter-spacing="4">FULL-STACK DEVELOPER</text>
+<path fill="#c9a54c" d="M340 54l8 8-8 8-8-8zM340 150l8 8-8 8-8-8z"/>
+</svg>
